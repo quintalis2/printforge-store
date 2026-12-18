@@ -60,3 +60,13 @@
 
 ---
 
+## Caregiver Command Center ($7)
+
+**Etsy title:** Caregiver Daily Log Printable, Elderly Parent Care Binder, Medication Tracker Printable, Caregiver Handoff Notes, Home Care Log Template, Instant Download
+
+**Tags:** caregiver daily log, caregiver binder, elderly parent care, medication tracker, home care log, senior care planner, caregiver handoff, medical organizer, aging parents, printable pdf, instant download, respite care, caregiver gift
+
+**Description:** An 11-page printable caregiver binder for families caring for an aging parent: daily care log, medication week grid, symptom log, appointment notes, refill tracker, and a 60-second handoff sheet for when more than one person is on duty. No fluff, ink-friendly, made for the person who got handed this job suddenly.
+
+---
+
