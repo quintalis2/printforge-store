@@ -70,3 +70,13 @@
 
 ---
 
+## The Just-in-Case Binder ($8)
+
+**Etsy title:** Just in Case Binder Printable, Emergency Document Organizer, Important Documents Checklist, End of Life Planning Starter, Family Emergency Planner, Instant Download
+
+**Tags:** just in case binder, emergency binder printable, important documents organizer, end of life planning, estate planning starter, family emergency plan, medical info sheet, legacy planner, household binder, printable pdf, instant download, executor checklist, adulting checklist
+
+**Description:** A 10-page honest emergency binder for people who would never fill out a 118-page one: where the documents live, who the people are, how the autopay works, and one page to grab at the hospital. Set it up in 30 minutes, update it once a year.
+
+---
+
